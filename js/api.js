@@ -18,7 +18,7 @@ async function apiRequest(endpoint, options = {}, retry = true) {
     });
 
     // Якщо access-токен прострочений — пробуємо його оновити.
-    if (response.status === 401 && retry) {
+    if (response.status === 401 && retry && !endpoint.startsWith("/api/token/")) {
         const refreshToken = sessionStorage.getItem("refreshToken");
 
         if (!refreshToken) {
