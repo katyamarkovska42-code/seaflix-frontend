@@ -312,3 +312,91 @@
         align-items: flex-start;
     }
 }
+
+/* Пропозиції фільмів */
+
+.suggestion-search {
+    flex: 1;
+}
+
+.suggestion-search input {
+    width: 100%;
+}
+
+.suggest-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.suggest-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.suggest-form select,
+.suggest-form textarea {
+    background: #111;
+    color: var(--text);
+    border: 1px solid #383838;
+    border-radius: 4px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.suggest-form select:focus,
+.suggest-form textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.suggest-form .auth-button {
+    align-self: flex-start;
+    margin-top: 0;
+    padding: 12px 24px;
+}
+
+.suggestion-login {
+    display: inline-block;
+    padding: 12px 24px;
+}
+
+.suggestion-actions {
+    align-items: center;
+}
+
+.suggestion-actions .auth-button {
+    margin-top: 0;
+    padding: 12px 20px;
+}
+
+.suggestion-votes {
+    color: var(--muted);
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.vote-button.voted {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.suggestion-status-open {
+    background: rgba(214, 155, 100, 0.15);
+    color: var(--accent);
+}
+
+.suggestion-status-accepted {
+    background: rgba(120, 190, 120, 0.15);
+    color: #8fd18f;
+}
+
+.suggestion-status-rejected {
+    background: #2a2a2a;
+    color: var(--muted);
+}
