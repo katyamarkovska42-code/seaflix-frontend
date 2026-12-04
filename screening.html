@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Показ — Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/screenings.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="screenings.html" class="active">Покази</a>
+        <a href="my-registrations.html">Мої реєстрації</a>
+        <a href="suggestions.html">Пропозиції</a>
+        <a href="my-films.html">Мої фільми</a>
+        <a href="profile.html">Профіль</a>
+        <a href="donations.html">Донати</a>
+        <button id="logout-button" class="auth-button">Вийти</button>
+    </nav>
+</header>
+
+<main class="films-page">
+
+    <a href="screenings.html" class="screening-back">← Усі покази</a>
+
+    <section id="screening-details" class="screening-details">
+        <p>Завантаження показу...</p>
+    </section>
+
+    <section class="screening-registration">
+        <h2>Реєстрація</h2>
+        <p id="registration-info" class="screening-info"></p>
+
+        <div class="screening-actions">
+            <button type="button" id="register-button" class="auth-button" hidden>
+                Зареєструватися
+            </button>
+
+            <button type="button" id="cancel-button" class="screenings-reset" hidden>
+                Скасувати реєстрацію
+            </button>
+
+            <a href="login.html" id="login-link" class="screening-link" hidden>
+                Увійти, щоб зареєструватися
+            </a>
+        </div>
+
+        <p id="registration-message" class="film-message"></p>
+    </section>
+
+    <section class="screening-participants">
+        <h2>Учасники</h2>
+        <ul id="participants-list" class="participants-list">
+            <li class="empty-films">Учасників бачать лише ті, хто увійшов.</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Seatflix. Кіно об'єднує.</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/screening.js"></script>
+
+</body>
+</html>

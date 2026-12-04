@@ -127,3 +127,122 @@
 .screenings-more[hidden] {
     display: none;
 }
+
+/* Сторінка одного показу */
+
+.screening-back {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.screening-back:hover {
+    color: var(--accent);
+}
+
+.screening-details {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.screening-poster {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.screening-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.screening-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 44px;
+    margin-bottom: 12px;
+}
+
+.screening-facts {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 12px 20px;
+    margin: 20px 0;
+}
+
+.screening-facts dt {
+    color: var(--muted);
+}
+
+.screening-description {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.screening-registration,
+.screening-participants {
+    background: var(--surface);
+    border: 1px solid #303030;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.screening-registration h2,
+.screening-participants h2 {
+    margin-bottom: 15px;
+}
+
+.screening-info {
+    color: var(--muted);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.screening-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.screening-actions .auth-button {
+    margin-top: 0;
+    padding: 12px 24px;
+}
+
+.screening-actions .screening-link {
+    margin-top: 0;
+    padding: 12px 24px;
+}
+
+.screening-actions [hidden] {
+    display: none;
+}
+
+.participants-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.participants-list li:not(.empty-films) {
+    padding: 8px 14px;
+    background: #252525;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+@media (max-width: 800px) {
+    .screening-details {
+        grid-template-columns: 1fr;
+    }
+
+    .screening-poster {
+        height: 320px;
+    }
+}
