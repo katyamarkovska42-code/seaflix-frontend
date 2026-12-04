@@ -1,6 +1,4 @@
 const registerForm = document.getElementById("register-form");
-console.log("auth.js підключено");
-console.log("Форма реєстрації:", registerForm);
 
 if (registerForm) {
     registerForm.addEventListener("submit", async (event) => {
