@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Покази — Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/screenings.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="screenings.html" class="active">Покази</a>
+        <a href="my-registrations.html">Мої реєстрації</a>
+        <a href="suggestions.html">Пропозиції</a>
+        <a href="my-films.html">Мої фільми</a>
+        <a href="profile.html">Профіль</a>
+        <a href="donations.html">Донати</a>
+        <button id="logout-button" class="auth-button">Вийти</button>
+    </nav>
+</header>
+
+<main class="films-page">
+
+    <section class="films-heading">
+        <p class="eyebrow">CLUB SCREENINGS</p>
+        <h1>Покази</h1>
+        <p>
+            Обирай кінопоказ, дивись, скільки лишилося місць,
+            і реєструйся, поки є вільні.
+        </p>
+    </section>
+
+    <form id="screenings-filter" class="screenings-filter">
+        <label>
+            Дата
+            <input type="date" id="filter-date">
+        </label>
+
+        <label>
+            Статус
+            <select id="filter-status">
+                <option value="scheduled">Заплановані</option>
+                <option value="">Усі</option>
+                <option value="completed">Завершені</option>
+                <option value="cancelled">Скасовані</option>
+            </select>
+        </label>
+
+        <button type="button" id="filter-reset" class="screenings-reset">
+            Скинути
+        </button>
+    </form>
+
+    <div id="screenings-list" class="films-grid">
+        <p>Завантаження показів...</p>
+    </div>
+
+    <button type="button" id="load-more" class="auth-button screenings-more" hidden>
+        Показати ще
+    </button>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Seatflix. Кіно об'єднує.</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/screenings.js"></script>
+
+</body>
+</html>

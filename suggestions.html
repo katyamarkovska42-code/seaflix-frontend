@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пропозиції — Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/screenings.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="screenings.html">Покази</a>
+        <a href="my-registrations.html">Мої реєстрації</a>
+        <a href="suggestions.html" class="active">Пропозиції</a>
+        <a href="my-films.html">Мої фільми</a>
+        <a href="profile.html">Профіль</a>
+        <a href="donations.html">Донати</a>
+        <button id="logout-button" class="auth-button">Вийти</button>
+    </nav>
+</header>
+
+<main class="films-page">
+
+    <section class="films-heading">
+        <p class="eyebrow">WHAT WE WATCH NEXT</p>
+        <h1>Пропозиції фільмів</h1>
+        <p>
+            Пропонуй фільми для наступних показів і голосуй за ті,
+            які хочеш побачити на великому екрані.
+        </p>
+    </section>
+
+    <section id="suggest-section" class="screening-registration">
+        <h2>Запропонувати фільм</h2>
+
+        <form id="film-search-form" class="screenings-filter">
+            <label class="suggestion-search">
+                Пошук у каталозі
+                <input type="search" id="film-search" placeholder="Назва фільму...">
+            </label>
+
+            <button type="submit" class="screenings-reset">Шукати</button>
+        </form>
+
+        <form id="suggest-form" class="suggest-form">
+            <label>
+                Фільм
+                <select id="film-select" required>
+                    <option value="">Завантаження каталогу...</option>
+                </select>
+            </label>
+
+            <label>
+                Чому варто подивитися (необов'язково)
+                <textarea id="suggest-comment" rows="3" maxlength="1000"></textarea>
+            </label>
+
+            <button type="submit" class="auth-button">Запропонувати</button>
+        </form>
+
+        <p id="suggest-message" class="film-message"></p>
+    </section>
+
+    <form id="suggestions-filter" class="screenings-filter">
+        <label>
+            Статус
+            <select id="filter-status">
+                <option value="open">Голосування триває</option>
+                <option value="accepted">Прийняті</option>
+                <option value="rejected">Відхилені</option>
+                <option value="">Усі</option>
+            </select>
+        </label>
+
+        <label>
+            Сортування
+            <select id="filter-ordering">
+                <option value="popular">Найпопулярніші</option>
+                <option value="">Найновіші</option>
+            </select>
+        </label>
+    </form>
+
+    <p id="list-message" class="film-message"></p>
+
+    <div id="suggestions-list" class="registrations-list">
+        <p>Завантаження пропозицій...</p>
+    </div>
+
+    <button type="button" id="load-more" class="auth-button screenings-more" hidden>
+        Показати ще
+    </button>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Seatflix. Кіно об'єднує.</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/suggestions.js"></script>
+
+</body>
+</html>

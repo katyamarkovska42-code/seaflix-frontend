@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мої реєстрації — Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/screenings.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="screenings.html">Покази</a>
+        <a href="my-registrations.html" class="active">Мої реєстрації</a>
+        <a href="suggestions.html">Пропозиції</a>
+        <a href="my-films.html">Мої фільми</a>
+        <a href="profile.html">Профіль</a>
+        <a href="donations.html">Донати</a>
+        <button id="logout-button" class="auth-button">Вийти</button>
+    </nav>
+</header>
+
+<main class="films-page">
+
+    <section class="films-heading">
+        <p class="eyebrow">MY TICKETS</p>
+        <h1>Мої реєстрації</h1>
+        <p>
+            Покази, на які в тебе є реєстрація або місце в черзі.
+        </p>
+    </section>
+
+    <p id="registrations-message" class="film-message"></p>
+
+    <div id="registrations-list" class="registrations-list">
+        <p>Завантаження реєстрацій...</p>
+    </div>
+
+    <button type="button" id="load-more" class="auth-button screenings-more" hidden>
+        Показати ще
+    </button>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Seatflix. Кіно об'єднує.</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/registrations.js"></script>
+
+</body>
+</html>
