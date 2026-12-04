@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мої фільми — Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="profile.html">Мій профіль</a>
+        <a href="donations.html">Донати</a>
+        <button id="logout-button" class="auth-button">Вийти</button>
+    </nav>
+</header>
+
+<main class="films-page">
+
+    <section class="films-heading">
+        <p class="eyebrow">YOUR CINEMA COLLECTION</p>
+        <h1>Мої фільми</h1>
+        <p>
+            Зберігай фільми, які хочеш переглянути,
+            та відзначай ті, які вже побачила.
+        </p>
+    </section>
+
+    <section class="film-search-section">
+        <h2>Знайти фільм</h2>
+
+        <form id="film-search-form" class="film-search-form">
+            <input
+                type="search"
+                id="film-search"
+                placeholder="Введи назву фільму..."
+            >
+
+            <button type="submit" class="auth-button">
+                Шукати
+            </button>
+        </form>
+
+        <form id="add-film-form" class="add-film-form">
+            <label for="film-select">Обери фільм із каталогу</label>
+
+            <select id="film-select" required>
+                <option value="">Завантаження каталогу...</option>
+            </select>
+
+            <button type="submit" class="auth-button">
+                Додати до списку
+            </button>
+        </form>
+
+        <p id="film-search-message" class="film-message"></p>
+    </section>
+
+    <section class="film-list-section">
+        <h2>Хочу переглянути</h2>
+        <div id="want-to-watch-list" class="films-grid">
+            <p>Завантаження списку...</p>
+        </div>
+    </section>
+
+    <section class="film-list-section">
+        <h2>Переглянуті</h2>
+        <div id="watched-list" class="films-grid">
+            <p>Завантаження списку...</p>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Seatflix. Кіно об'єднує.</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/film-lists.js"></script>
+
+</body>
+</html>

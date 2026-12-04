@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Донати | Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <h1>Seatflix</h1>
+
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="profile.html">Профіль</a>
+            <a href="my-films.html">Мої фільми</a>
+            <a href="google-calendar.html">Google Calendar</a>
+            <a href="donations.html" class="active">Донати</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container donations-page">
+
+    <section class="donations-hero">
+        <div class="donations-hero-content">
+            <p class="donations-label">ПІДТРИМАЙ НАШ КІНОКЛУБ</p>
+
+            <h2>Кіно об'єднує людей</h2>
+
+            <p>
+                Seatflix — це не просто перегляд фільмів.
+                Це можливість збиратися разом, обговорювати цікаві історії
+                та створювати приємні спогади.
+            </p>
+
+            <p>
+                Твій донат допоможе нам організовувати затишні кінопокази,
+                купувати чай, печиво та інші смаколики для учасників.
+            </p>
+        </div>
+
+        <div class="donations-hero-decoration">
+            <span>🎬</span>
+            <span>🍪</span>
+            <span>☕</span>
+        </div>
+    </section>
+
+
+    <section class="donation-form-section">
+
+        <div class="section-heading">
+            <p class="donations-label">ТВОЯ ПІДТРИМКА</p>
+            <h2>Зробити донат</h2>
+
+            <p>
+                Обери суму, валюту та перейди до безпечної оплати.
+            </p>
+        </div>
+
+        <form id="donation-form" class="donation-form">
+
+            <label for="donation-amount">
+                Сума донату
+            </label>
+
+            <div class="amount-input-wrapper">
+                <input
+                    type="number"
+                    id="donation-amount"
+                    name="amount"
+                    min="0.01"
+                    max="100000"
+                    step="0.01"
+                    placeholder="Наприклад, 100"
+                    required
+                >
+            </div>
+
+            <label for="donation-currency">
+                Валюта
+            </label>
+
+            <select
+                id="donation-currency"
+                name="currency"
+                required
+            >
+                <option value="UAH">UAH — гривня</option>
+                <option value="USD">USD — долар</option>
+                <option value="EUR">EUR — євро</option>
+            </select>
+
+            <div class="donation-quick-amounts">
+                <p>Швидкий вибір суми:</p>
+
+                <div class="quick-amount-buttons">
+                    <button type="button" data-amount="50">50 ₴</button>
+                    <button type="button" data-amount="100">100 ₴</button>
+                    <button type="button" data-amount="200">200 ₴</button>
+                    <button type="button" data-amount="500">500 ₴</button>
+                </div>
+            </div>
+
+            <button type="submit" class="donation-submit-button">
+                Створити донат
+            </button>
+
+            <p id="donation-message" class="donation-message"></p>
+
+            <p class="donation-payment-note">
+                Після створення донату ти зможеш перейти до оплати через LiqPay.
+            </p>
+
+        </form>
+
+    </section>
+
+
+    <section class="donation-history-section">
+
+        <div class="section-heading">
+            <p class="donations-label">ТВОЇ ВНЕСКИ</p>
+            <h2>Історія донатів</h2>
+
+            <p>
+                Тут відображаються створені тобою донати та їхні статуси.
+            </p>
+        </div>
+
+        <div id="donations-list" class="donations-list">
+            Завантаження історії...
+        </div>
+
+    </section>
+
+
+    <section class="donations-thank-you">
+        <div class="thank-you-icon">🍪</div>
+
+        <h2>Дякуємо за підтримку!</h2>
+
+        <p>
+            Навіть невеликий внесок допомагає зробити наші кінопокази
+            ще затишнішими.
+        </p>
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+    <div class="container">
+        <p>Seatflix — місце, де зустрічаються кіно та люди.</p>
+    </div>
+</footer>
+
+
+<script src="js/api.js"></script>
+<script src="js/donations.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const amountInput = document.getElementById("donation-amount");
+    const quickButtons = document.querySelectorAll("[data-amount]");
+
+    quickButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+            amountInput.value = button.dataset.amount;
+            amountInput.focus();
+        });
+    });
+});
+</script>
+
+</body>
+</html>
