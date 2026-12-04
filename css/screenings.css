@@ -246,3 +246,69 @@
         height: 320px;
     }
 }
+
+/* Мої реєстрації */
+
+.registrations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.registration-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: var(--surface);
+    border: 1px solid #303030;
+    border-radius: 8px;
+    padding: 24px 28px;
+}
+
+.registration-info .screening-status {
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.registration-info h3 {
+    font-size: 22px;
+    margin: 4px 0 8px;
+}
+
+.registration-info .film-card-meta {
+    margin-bottom: 6px;
+}
+
+.registration-status-registered {
+    background: rgba(120, 190, 120, 0.15);
+    color: #8fd18f;
+}
+
+.registration-status-waitlisted {
+    background: rgba(214, 155, 100, 0.15);
+    color: var(--accent);
+}
+
+.registration-actions {
+    display: flex;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.registration-actions .screening-link {
+    margin-top: 0;
+    padding: 12px 20px;
+}
+
+.registration-empty-link {
+    color: var(--accent);
+    margin-left: 6px;
+}
+
+@media (max-width: 700px) {
+    .registration-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
