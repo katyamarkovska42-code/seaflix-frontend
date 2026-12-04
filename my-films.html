@@ -1,14 +1,14 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>РњРѕС— С„С–Р»СЊРјРё вЂ” Seatflix</title>
+    <title>Мої фільми — Seatflix</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-<header class="site-header">
+<header class="header">
     <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
 
     <nav class="navigation">
@@ -16,9 +16,10 @@
         <a href="screenings.html">Покази</a>
         <a href="my-registrations.html">Мої реєстрації</a>
         <a href="suggestions.html">Пропозиції</a>
-        <a href="my-films.html" class="active">Мої фільми</a>
+        <a href="my-films.html">Мої фільми</a>
         <a href="profile.html">Профіль</a>
         <a href="donations.html">Донати</a>
+        <button id="logout-button" class="auth-button">Вийти</button>
     </nav>
 </header>
 
@@ -26,37 +27,37 @@
 
     <section class="films-heading">
         <p class="eyebrow">YOUR CINEMA COLLECTION</p>
-        <h1>РњРѕС— С„С–Р»СЊРјРё</h1>
+        <h1>Мої фільми</h1>
         <p>
-            Р—Р±РµСЂС–РіР°Р№ С„С–Р»СЊРјРё, СЏРєС– С…РѕС‡РµС€ РїРµСЂРµРіР»СЏРЅСѓС‚Рё,
-            С‚Р° РІС–РґР·РЅР°С‡Р°Р№ С‚С–, СЏРєС– РІР¶Рµ РїРѕР±Р°С‡РёР»Р°.
+            Зберігай фільми, які хочеш переглянути,
+            та відзначай ті, які вже побачила.
         </p>
     </section>
 
     <section class="film-search-section">
-        <h2>Р—РЅР°Р№С‚Рё С„С–Р»СЊРј</h2>
+        <h2>Знайти фільм</h2>
 
         <form id="film-search-form" class="film-search-form">
             <input
                 type="search"
                 id="film-search"
-                placeholder="Р’РІРµРґРё РЅР°Р·РІСѓ С„С–Р»СЊРјСѓ..."
+                placeholder="Введи назву фільму..."
             >
 
             <button type="submit" class="auth-button">
-                РЁСѓРєР°С‚Рё
+                Шукати
             </button>
         </form>
 
         <form id="add-film-form" class="add-film-form">
-            <label for="film-select">РћР±РµСЂРё С„С–Р»СЊРј С–Р· РєР°С‚Р°Р»РѕРіСѓ</label>
+            <label for="film-select">Обери фільм із каталогу</label>
 
             <select id="film-select" required>
-                <option value="">Р—Р°РІР°РЅС‚Р°Р¶РµРЅРЅСЏ РєР°С‚Р°Р»РѕРіСѓ...</option>
+                <option value="">Завантаження каталогу...</option>
             </select>
 
             <button type="submit" class="auth-button">
-                Р”РѕРґР°С‚Рё РґРѕ СЃРїРёСЃРєСѓ
+                Додати до списку
             </button>
         </form>
 
@@ -64,23 +65,23 @@
     </section>
 
     <section class="film-list-section">
-        <h2>РҐРѕС‡Сѓ РїРµСЂРµРіР»СЏРЅСѓС‚Рё</h2>
+        <h2>Хочу переглянути</h2>
         <div id="want-to-watch-list" class="films-grid">
-            <p>Р—Р°РІР°РЅС‚Р°Р¶РµРЅРЅСЏ СЃРїРёСЃРєСѓ...</p>
+            <p>Завантаження списку...</p>
         </div>
     </section>
 
     <section class="film-list-section">
-        <h2>РџРµСЂРµРіР»СЏРЅСѓС‚С–</h2>
+        <h2>Переглянуті</h2>
         <div id="watched-list" class="films-grid">
-            <p>Р—Р°РІР°РЅС‚Р°Р¶РµРЅРЅСЏ СЃРїРёСЃРєСѓ...</p>
+            <p>Завантаження списку...</p>
         </div>
     </section>
 
 </main>
 
 <footer class="footer">
-    <p>В© 2026 Seatflix. РљС–РЅРѕ РѕР±'С”РґРЅСѓС”.</p>
+    <p>© 2026 Seatflix. Кіно об'єднує.</p>
 </footer>
 
 <script src="js/api.js"></script>
