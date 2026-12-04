@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вхід — Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="register.html">Реєстрація</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+    <section class="auth-card">
+        <p class="eyebrow">РАДІ ЗНОВУ ТЕБЕ БАЧИТИ</p>
+
+        <h1>З поверненням!</h1>
+
+        <p class="auth-description">
+            Увійди до свого акаунта, щоб продовжити користуватися Seatflix.
+        </p>
+
+        <form id="login-form">
+            <label for="username">Ім'я користувача</label>
+            <input type="text" id="username" name="username"
+                   placeholder="Введи ім'я користувача" required>
+
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Введи пароль" required>
+
+            <button type="submit" class="auth-button">
+                Увійти
+            </button>
+        </form>
+
+        <p class="auth-switch">
+            Ще не маєш акаунта?
+            <a href="register.html">Зареєструватися</a>
+        </p>
+    </section>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій профіль | Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="screenings.html">Покази</a>
+        <a href="my-registrations.html">Мої реєстрації</a>
+        <a href="suggestions.html">Пропозиції</a>
+        <a href="my-films.html">Мої фільми</a>
+        <a href="profile.html" class="active">Профіль</a>
+        <a href="donations.html">Донати</a>
+    </nav>
+</header>
+
+<main class="container profile-page">
+
+    <section class="profile-welcome">
+        <div class="profile-avatar">🎬</div>
+        <div>
+            <p class="profile-label">ОСОБИСТИЙ КАБІНЕТ</p>
+            <h2>Мій профіль</h2>
+            <p>Керуй своїми даними та можливостями Seatflix.</p>
+        </div>
+    </section>
+
+    <div class="profile-layout">
+
+        <section class="profile-card">
+            <h3>Особисті дані</h3>
+            <p class="profile-description">
+                Тут можна переглянути та змінити інформацію свого облікового запису.
+            </p>
+
+            <div class="username-display">
+                <span>Ім'я користувача</span>
+                <strong id="profile-username">Завантаження...</strong>
+            </div>
+
+            <form id="profile-form">
+
+                <label for="profile-email-input">Електронна пошта</label>
+                <input
+                    type="email"
+                    id="profile-email-input"
+                    placeholder="example@email.com"
+                    required
+                >
+
+                <label for="profile-first-name-input">Ім'я</label>
+                <input
+                    type="text"
+                    id="profile-first-name-input"
+                    placeholder="Твоє ім'я"
+                >
+
+                <label for="profile-last-name-input">Прізвище</label>
+                <input
+                    type="text"
+                    id="profile-last-name-input"
+                    placeholder="Твоє прізвище"
+                >
+
+                <button type="submit" class="profile-save-button">
+                    Зберегти зміни
+                </button>
+
+                <p id="profile-message" class="profile-message"></p>
+            </form>
+        </section>
+
+        <aside class="profile-sidebar">
+
+            <section class="profile-card">
+                <h3>Можливості Seatflix</h3>
+
+                <a class="profile-menu-link" href="my-films.html">
+                    <span>🎞️</span>
+                    <div>
+                        <strong>Мої фільми</strong>
+                        <small>Списки перегляду та улюблені фільми</small>
+                    </div>
+                    <span>›</span>
+                </a>
+
+                <a class="profile-menu-link" href="google-calendar.html">
+                    <span>📅</span>
+                    <div>
+                        <strong>Google Calendar</strong>
+                        <small>Підключення календаря</small>
+                    </div>
+                    <span>›</span>
+                </a>
+
+                <a class="profile-menu-link" href="donations.html">
+                    <span>🍪</span>
+                    <div>
+                        <strong>Донати</strong>
+                        <small>Підтримка нашого кіноклубу</small>
+                    </div>
+                    <span>›</span>
+                </a>
+            </section>
+
+            <section class="profile-card profile-logout-card">
+                <h3>Обліковий запис</h3>
+                <p>Завершити поточний сеанс роботи.</p>
+                <button type="button" id="logout-button">
+                    Вийти з акаунта
+                </button>
+            </section>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>Seatflix — місце, де зустрічаються кіно та люди.</p>
+    </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/profile.js"></script>
+
+</body>
+</html>

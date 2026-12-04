@@ -1,0 +1,1081 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+    --background: #111111;
+    --surface: #1b1b1b;
+    --text: #f5f1eb;
+    --muted: #aaa39a;
+    --accent: #d69b64;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header {
+    min-height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #292929;
+}
+
+.site-header {
+    min-height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #292929;
+}
+
+.site-header .container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-header nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.site-header nav a:hover {
+    color: var(--text);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.navigation a:hover {
+    color: var(--text);
+}
+
+.nav-button,
+.primary-button {
+    background: var(--accent);
+    color: #17120e;
+    padding: 13px 22px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 100px 12%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, #111111 20%, rgba(17,17,17,0.85) 55%, rgba(17,17,17,0.35)),
+        linear-gradient(0deg, #111111, transparent 50%),
+        url('../images/cinema.jpg') center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 35px;
+}
+
+.primary-button {
+    display: inline-block;
+    transition: 0.2s;
+}
+
+.primary-button:hover,
+.nav-button:hover {
+    background: #e5b487;
+}
+
+.about {
+    padding: 80px 12%;
+    max-width: 900px;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about > p:last-child {
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 650px;
+}
+
+.footer {
+    padding: 25px 8%;
+    border-top: 1px solid #292929;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+}
+
+
+/* AUTHENTICATION PAGES */
+
+.auth-container {
+    min-height: calc(100vh - 82px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 480px;
+    background: var(--surface);
+    padding: 45px;
+    border: 1px solid #303030;
+    border-radius: 8px;
+}
+
+.auth-card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.auth-description {
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-card label {
+    font-size: 13px;
+    margin-bottom: 9px;
+    margin-top: 18px;
+}
+
+.auth-card input {
+    background: #111111;
+    color: var(--text);
+    border: 1px solid #383838;
+    border-radius: 4px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.auth-card input:focus {
+    border-color: var(--accent);
+}
+
+.auth-button {
+    margin-top: 28px;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    background: var(--accent);
+    color: #17120e;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.auth-button:hover {
+    background: #e5b487;
+}
+
+.auth-switch {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+.auth-switch a {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* PROFILE PAGE */
+
+.profile-info {
+    margin-top: 25px;
+}
+
+.profile-info p {
+    color: var(--muted);
+    margin-bottom: 22px;
+    line-height: 1.7;
+}
+
+.profile-info strong {
+    color: var(--text);
+}
+
+.profile-info form {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-info label {
+    margin-top: 18px;
+    margin-bottom: 9px;
+    font-size: 13px;
+}
+
+.profile-info input {
+    background: #111111;
+    color: var(--text);
+    border: 1px solid #383838;
+    border-radius: 4px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.profile-info input:focus {
+    border-color: var(--accent);
+}
+
+
+/* MY FILMS PAGE */
+
+.films-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.films-heading {
+    margin-bottom: 55px;
+}
+
+.films-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.films-heading > p:last-child {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.film-search-section {
+    background: var(--surface);
+    border: 1px solid #303030;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 55px;
+}
+
+.film-search-section h2,
+.film-list-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.film-search-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.film-search-form input,
+.add-film-form select {
+    flex: 1;
+    min-width: 0;
+    background: #111;
+    color: var(--text);
+    border: 1px solid #383838;
+    border-radius: 4px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.film-search-form input:focus,
+.add-film-form select:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.add-film-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.add-film-form label {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.add-film-form button {
+    align-self: flex-start;
+}
+
+.film-message {
+    color: var(--accent);
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.film-list-section {
+    margin-bottom: 60px;
+}
+
+.films-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.film-card {
+    background: var(--surface);
+    border: 1px solid #303030;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.film-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background: #252525;
+}
+
+.film-card-content {
+    padding: 20px;
+}
+
+.film-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.film-card-description {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 12px 0;
+}
+
+.film-card-meta {
+    color: var(--accent);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.film-card label {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 15px 0 7px;
+}
+
+.film-card select {
+    width: 100%;
+    padding: 11px;
+    background: #111;
+    color: var(--text);
+    border: 1px solid #383838;
+    border-radius: 4px;
+}
+
+.film-card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.film-card-actions button {
+    flex: 1;
+    padding: 11px 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.save-film-button {
+    background: var(--accent);
+    color: #17120e;
+}
+
+.delete-film-button {
+    background: #383838;
+    color: var(--text);
+}
+
+.film-card-actions button:hover {
+    opacity: 0.8;
+}
+
+.empty-films {
+    color: var(--muted);
+    padding: 20px 0;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .films-page {
+        padding: 35px 18px;
+    }
+
+    .films-heading h1 {
+        font-size: 36px;
+    }
+
+    .film-search-section {
+        padding: 20px;
+    }
+
+    .film-search-form {
+        flex-direction: column;
+    }
+
+    .film-search-form button {
+        width: 100%;
+    }
+}
+
+
+.calendar-page {
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.calendar-section {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.calendar-section h2 {
+    margin-bottom: 20px;
+}
+
+.calendar-section p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#connect-calendar-button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#connect-calendar-button:hover {
+    background-color: #555;
+}
+
+#connect-calendar-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#calendar-message {
+    margin-top: 15px;
+}
+
+
+/* ================================
+   DONATIONS PAGE
+================================ */
+
+.donations-page {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding-bottom: 50px;
+}
+
+.donations-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 55px;
+    margin-bottom: 45px;
+    background: linear-gradient(135deg, #f1e9df, #e7d7c7);
+    border-radius: 18px;
+}
+
+.donations-hero-content {
+    max-width: 650px;
+}
+
+.donations-label {
+    color: #92745c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.donations-hero h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #332820;
+}
+
+.donations-hero p:not(.donations-label) {
+    color: #66564a;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.donations-hero-decoration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    font-size: 55px;
+}
+
+.donations-hero-decoration span:nth-child(2) {
+    font-size: 65px;
+}
+
+.donation-form-section,
+.donation-history-section {
+    background: #ffffff;
+    padding: 40px;
+    margin-bottom: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.section-heading {
+    margin-bottom: 28px;
+}
+
+.section-heading h2 {
+    color: #332820;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+    line-height: 1.6;
+}
+
+.donation-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    gap: 12px;
+}
+
+.donation-form label {
+    font-weight: 600;
+    color: #44382f;
+    margin-top: 8px;
+}
+
+.donation-form input,
+.donation-form select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ded6ce;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #fff;
+}
+
+.donation-form input:focus,
+.donation-form select:focus {
+    outline: none;
+    border-color: #9b795c;
+    box-shadow: 0 0 0 3px rgba(155, 121, 92, 0.12);
+}
+
+.donation-quick-amounts {
+    margin-top: 15px;
+}
+
+.donation-quick-amounts p {
+    margin-bottom: 12px;
+    color: #66564a;
+}
+
+.quick-amount-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.quick-amount-buttons button {
+    padding: 10px 20px;
+    background: #f3ece5;
+    color: #574333;
+    border: 1px solid #e4d8cb;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.quick-amount-buttons button:hover {
+    background: #e7d7c7;
+}
+
+.donation-submit-button {
+    margin-top: 20px;
+    padding: 15px 22px;
+    background: #5b4535;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.donation-submit-button:hover {
+    background: #765a43;
+}
+
+.donation-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.donation-message {
+    margin-top: 8px;
+    color: #8a493b;
+    line-height: 1.5;
+}
+
+.donation-payment-note {
+    color: #888;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.donations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.donation-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #eee5dc;
+    border-radius: 10px;
+    background: #fdfbf9;
+}
+
+.donation-card p {
+    margin: 0;
+    color: #554638;
+}
+
+.donation-card button {
+    padding: 9px 18px;
+    background: #5b4535;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.donation-card button:hover {
+    background: #765a43;
+}
+
+.donation-card button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.donations-thank-you {
+    text-align: center;
+    padding: 45px 25px;
+    background: #f4eee8;
+    border-radius: 16px;
+}
+
+.thank-you-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.donations-thank-you h2 {
+    color: #443528;
+    margin-bottom: 12px;
+}
+
+.donations-thank-you p {
+    color: #746456;
+    line-height: 1.7;
+}
+
+.site-footer {
+    padding: 25px 0;
+    text-align: center;
+    background: #332820;
+    color: #fff;
+}
+
+@media (max-width: 700px) {
+    .donations-page {
+        margin: 20px auto;
+        padding: 0 12px 30px;
+    }
+
+    .donations-hero {
+        padding: 30px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .donations-hero h2 {
+        font-size: 29px;
+    }
+
+    .donations-hero-decoration {
+        flex-direction: row;
+        align-self: center;
+    }
+
+    .donation-form-section,
+    .donation-history-section {
+        padding: 25px 18px;
+    }
+
+    .donation-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .quick-amount-buttons button {
+        flex: 1 1 35%;
+    }
+}
+
+
+/* ================================
+   PROFILE PAGE
+================================ */
+
+.profile-page {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding-bottom: 50px;
+}
+
+.profile-welcome {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 35px;
+    margin-bottom: 30px;
+    background: linear-gradient(135deg, #eee5dc, #f8f3ed);
+    border-radius: 16px;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 50%;
+    font-size: 42px;
+}
+
+.profile-label {
+    color: #92745c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.profile-welcome h2 {
+    font-size: 32px;
+    color: #332820;
+    margin-bottom: 8px;
+}
+
+.profile-welcome p:last-child {
+    color: #76685c;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.profile-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    margin-bottom: 22px;
+}
+
+.profile-card h3 {
+    color: #3e3025;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.profile-description {
+    color: #888;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.username-display {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 15px;
+    margin-bottom: 22px;
+    background: #f7f2ed;
+    border-radius: 8px;
+}
+
+.username-display span {
+    color: #888;
+    font-size: 13px;
+}
+
+.username-display strong {
+    color: #49392d;
+    font-size: 17px;
+}
+
+#profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#profile-form label {
+    font-weight: 600;
+    color: #554638;
+    margin-top: 8px;
+}
+
+#profile-form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ded6ce;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#profile-form input:focus {
+    outline: none;
+    border-color: #9b795c;
+}
+
+.profile-save-button {
+    margin-top: 15px;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #5b4535;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.profile-save-button:hover {
+    background: #765a43;
+}
+
+.profile-save-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.profile-message {
+    min-height: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.profile-message.success {
+    color: #28734b;
+}
+
+.profile-message.error {
+    color: #b13b3b;
+}
+
+.profile-menu-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px 0;
+    border-bottom: 1px solid #eee8e2;
+    text-decoration: none;
+    color: #49392d;
+}
+
+.profile-menu-link:last-child {
+    border-bottom: none;
+}
+
+.profile-menu-link > span:first-child {
+    font-size: 25px;
+}
+
+.profile-menu-link > span:last-child {
+    margin-left: auto;
+    font-size: 25px;
+    color: #a28a75;
+}
+
+.profile-menu-link div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.profile-menu-link small {
+    color: #888;
+    line-height: 1.4;
+}
+
+.profile-menu-link:hover strong {
+    color: #a07855;
+}
+
+.profile-logout-card p {
+    color: #888;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+#logout-button {
+    width: 100%;
+    padding: 13px;
+    background: #f5e9e7;
+    color: #a13f36;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#logout-button:hover {
+    background: #eed8d5;
+}
+
+@media (max-width: 750px) {
+    .profile-page {
+        margin: 20px auto;
+        padding: 0 12px 30px;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-welcome {
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .profile-avatar {
+        width: 65px;
+        height: 65px;
+        font-size: 32px;
+        flex-shrink: 0;
+    }
+
+    .profile-welcome h2 {
+        font-size: 25px;
+    }
+
+    .profile-card {
+        padding: 22px 18px;
+    }
+}

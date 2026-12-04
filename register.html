@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстрація — Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+    <nav class="navigation">
+        <a href="index.html">Головна</a>
+        <a href="login.html">Увійти</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+    <section class="auth-card">
+        <p class="eyebrow">ЛАСКАВО ПРОСИМО ДО SEATFLIX</p>
+
+        <h1>Створи акаунт</h1>
+
+        <p class="auth-description">
+            Приєднуйся до нашого кіноклубу та відкривай кіно разом з іншими.
+        </p>
+
+        <form id="register-form">
+            <label for="username">Ім'я користувача</label>
+            <input type="text" id="username" name="username"
+                   placeholder="Наприклад, katya" required>
+
+            <label for="email">Електронна пошта</label>
+            <input type="email" id="email" name="email"
+                   placeholder="name@example.com" required>
+
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Введи пароль" required>
+
+            <label for="password-confirm">Підтвердження пароля</label>
+            <input type="password" id="password-confirm"
+                   name="password-confirm"
+                   placeholder="Повтори пароль" required>
+
+            <button type="submit" class="auth-button">
+                Зареєструватися
+            </button>
+        </form>
+
+        <p class="auth-switch">
+            Уже маєш акаунт?
+            <a href="login.html">Увійти</a>
+        </p>
+    </section>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

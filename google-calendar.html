@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Calendar | Seatflix</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <a href="index.html" class="logo">SEATFLIX<span>.</span></a>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="screenings.html">Покази</a>
+            <a href="my-registrations.html">Мої реєстрації</a>
+            <a href="suggestions.html">Пропозиції</a>
+            <a href="my-films.html">Мої фільми</a>
+            <a href="profile.html">Профіль</a>
+            <a href="donations.html">Донати</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container calendar-page">
+    <section class="calendar-section">
+        <h2>Google Calendar</h2>
+
+        <p>
+            Підключи свій Google Calendar, щоб отримувати
+            інформацію про кінопокази у своєму календарі.
+        </p>
+
+        <button id="connect-calendar-button" type="button">
+            Підключити Google Calendar
+        </button>
+
+        <p id="calendar-message"></p>
+    </section>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/google-calendar.js"></script>
+
+</body>
+</html>
